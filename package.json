@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "kore-web-sdk": "^11.20.0"
+  }
+}
